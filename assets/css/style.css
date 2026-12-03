@@ -2486,3 +2486,16 @@ header.site.stuck::before {
   .strip .so-long { display: none; }
   .strip .so-short { display: inline; }
 }
+/* Header on narrower desktop windows (Specials link added): tighten so nothing is cut on the right */
+@media (min-width: 981px) and (max-width: 1260px) {
+  .head-inner { gap: .7rem; }
+  nav.main a, nav.main .drop-toggle { padding: .4rem .45rem; font-size: 1rem; }
+  .head-cta { gap: 14px; }
+  .head-phone { font-size: 1.1rem; }
+  .head-cta .btn { padding-inline: 1rem; }
+}
+@media (min-width: 981px) and (max-width: 1120px) {
+  .head-phone { display: none; }
+  .brand .g { font-size: 1.7rem; }
+  .brand .a { font-size: 1.3rem; }
+}
